@@ -6,8 +6,11 @@ figma : https://www.figma.com/file/iasXXBUGdVjjQIJZzUj1JB/Maquette-Pixel-Up?node
 
 pixel art css : https://www.pixelartcss.com/
 
+Pixel Art : https://www.pixilart.com
+
 piskelapp : https://www.piskelapp.com/
 
 site : https://pctronique.github.io/pixel-up/project/www/public/
 
 site game : https://pctronique.github.io/pixel-up/project/www/public/game/
+
