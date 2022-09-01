@@ -1,4 +1,6 @@
+
 I - Pour faire fonctionner le site avec le jeux , mettre absolument à jour se qui est notez ci-dessous !
+
 
 PHP > **8.1.9**
 
@@ -8,9 +10,12 @@ Scoop > **v0.2.4**
 
 Composer version > **2.4.0**
 
+----------------------------------------------------------------------------------------------------------------------------------------------
+
 II - Rajouter dans le fichier my.ini, clic droit laragon > MySQL > my.ini (en-dessous de datadir= "C:/laragon/data/mysql") cette ligne de code :
 
 **sql_mode = "STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"**
+
 
 III - Créer un env.local dans le projet symfo - **le nom de la bdd est pixelup** 
 
