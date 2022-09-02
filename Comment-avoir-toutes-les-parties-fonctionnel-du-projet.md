@@ -12,6 +12,8 @@ Composer version > **2.4.0**
 
 faire un : scoop update
 
+cache clear : php bin/console cache:clear
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 II - Rajouter dans le fichier my.ini, clic droit laragon > MySQL > my.ini (en-dessous de datadir= "C:/laragon/data/mysql") cette ligne de code :
