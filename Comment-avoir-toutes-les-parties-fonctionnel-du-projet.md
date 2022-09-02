@@ -17,7 +17,7 @@ II - Rajouter dans le fichier my.ini, clic droit laragon > MySQL > my.ini (en-de
 **sql_mode = "STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"**
 
 
-III - Créer un env.local dans le projet symfo - **le nom de la bdd est pixelup** 
+III - Créer un ".env.local" dans le projet symfo - **le nom de la bdd est pixelup** 
 
 IV - Exécutez dans la console -> **Composer install **
 
