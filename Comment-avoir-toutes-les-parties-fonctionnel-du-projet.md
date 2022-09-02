@@ -19,6 +19,8 @@ II - Rajouter dans le fichier my.ini, clic droit laragon > MySQL > my.ini (en-de
 
 III - Créer un ".env.local" dans le projet symfo - **le nom de la bdd est pixelup** 
 
+DATABASE_URL="mysql://root:motdepasse@127.0.0.1:3306/pixelup?serverVersion=5.7&charset=utf8mb4"
+
 IV - Exécutez dans la console -> **Composer install **
 
 V - Exécutez dans la console -> **php bin/console doctrine:database:create**
