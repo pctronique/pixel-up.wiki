@@ -10,6 +10,8 @@ Scoop > **v0.2.4**
 
 Composer version > **2.4.0**
 
+faire un : scoop update
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 II - Rajouter dans le fichier my.ini, clic droit laragon > MySQL > my.ini (en-dessous de datadir= "C:/laragon/data/mysql") cette ligne de code :
