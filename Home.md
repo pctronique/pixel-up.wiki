@@ -10,7 +10,7 @@ Pixel Art : https://www.pixilart.com
 
 piskelapp : https://www.piskelapp.com/
 
-site : https://pctronique.github.io/pixel-up/project/www/public/
+site : https://pctronique.github.io/pixel-up/www/public/
 
-site game : https://pctronique.github.io/pixel-up/project/www/PixelUp/public/game/
+site game : https://pctronique.github.io/pixel-up/www/public/game/
 
